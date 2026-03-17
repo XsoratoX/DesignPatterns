@@ -8,17 +8,37 @@ public class Waitress {
     private List<MenuItem> breakfastItems;
     private MenuItem[] lunchItems;
 
-    public Waitress() {
-        this.pancakeHouseMenu = new PancakeHouseMenu();
-        this.dinerMenu = new DinerMenu();
+    public Waitress(PancakeHouseMenu pancakeHouseMenu, DinerMenu dinerMenu) {
+        this.pancakeHouseMenu = pancakeHouseMenu;
+        this.dinerMenu = dinerMenu;
 
-        this.breakfastItems = pancakeHouseMenu.getMenuItems();
-        this.lunchItems = dinerMenu.getMenuItems();
+        /*
+         * this.breakfastItems = pancakeHouseMenu.getMenuItems();
+         * this.lunchItems = dinerMenu.getMenuItems();
+         */
     }
 
     public void printMenu() {
-        printBreakfastMenu();
-        printLunchMenu();
+        /*
+         * printBreakfastMenu();
+         * printLunchMenu();
+         */
+        Iterator pancakeIterator = pancakeHouseMenu.createIterator();
+        Iterator dinerIterator = dinerMenu.createIterator();
+
+        System.out.println("メニュー\n---\n朝食");
+        printMenu(pancakeIterator);
+        System.out.println("メニュー\n---\n昼食");
+        printMenu(dinerIterator);
+    }
+
+    public void printMenu(Iterator iterator) {
+        while (iterator.hasNext()) {
+            MenuItem menuItem = iterator.next();
+            System.out.print(menuItem.getName() + "，");
+            System.out.print(menuItem.getPrice() + " -- ");
+            System.out.println(menuItem.getDescription());
+        }
     }
 
     public void printBreakfastMenu() {

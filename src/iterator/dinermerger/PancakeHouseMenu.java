@@ -23,8 +23,14 @@ public class PancakeHouseMenu {
         menuItems.add(menuItem);
     }
 
-    public List<MenuItem> getMenuItems() {
-        return this.menuItems;
+    /*
+     * public List<MenuItem> getMenuItems() {
+     * return this.menuItems;
+     * }
+     */
+
+    public Iterator createIterator() {
+        return new PancakeHouseMenuIterator(menuItems);
     }
 
     public String toString() {
