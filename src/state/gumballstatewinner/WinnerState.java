@@ -25,7 +25,7 @@ public class WinnerState implements State {
             this.gumballMachine.setState(this.gumballMachine.getSoldOutState());
         } else {
             this.gumballMachine.releaseBall();
-            System.out.println("勝利しました！25セントでガムボールを2つ手に入れれます");
+            System.out.println("当たりです！25セントで2つのガムボールがもらえます");
             if (this.gumballMachine.getCount() > 0) {
                 this.gumballMachine.setState(this.gumballMachine.getNoQuarterState());
             } else {
@@ -39,6 +39,6 @@ public class WinnerState implements State {
     }
 
     public String toString() {
-        return "勝利したので，25セントで2つのガムボールを出します";
+        return "当たったので，25セントで2つのガムボールを出します";
     }
 }
