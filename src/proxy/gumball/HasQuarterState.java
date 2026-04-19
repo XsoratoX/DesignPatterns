@@ -3,8 +3,9 @@ package proxy.gumball;
 import java.util.Random;
 
 public class HasQuarterState implements State {
+    private static final long serialVersionUID = 2L;
     Random randomWinner = new Random(System.currentTimeMillis());
-    private GumballMachine gumballMachine;
+    private transient GumballMachine gumballMachine;
 
     public HasQuarterState(GumballMachine gumballMachine) {
         this.gumballMachine = gumballMachine;

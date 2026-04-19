@@ -1,7 +1,8 @@
 package proxy.gumball;
 
 public class SoldOutState implements State {
-    private GumballMachine gumballMachine;
+    private static final long serialVersionUID = 2L;
+    private transient GumballMachine gumballMachine;
 
     public SoldOutState(GumballMachine gumballMachine) {
         this.gumballMachine = gumballMachine;

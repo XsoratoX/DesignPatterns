@@ -1,37 +1,24 @@
 package proxy.gumball;
 
+import java.rmi.Naming;
+
 public class GumballMachineTestDrive {
     public static void main(String[] args) {
-        int count = 0;
+        GumballMachineRemote gumballMachine = null;
+        int count;
 
         if (args.length < 2) {
-            System.out.println("GumballMacine <name> <inventory>");
+            System.out.println("GumballMachine <name> <inventory>");
             System.exit(1);
         }
 
-        count = Integer.parseInt(args[1]);
-        GumballMachine gumballMachine = new GumballMachine(args[0], count);
+        try {
+            count = Integer.parseInt(args[1]);
 
-        GumballMonitor monitor = new GumballMonitor(gumballMachine);
-        System.out.println(gumballMachine);
-
-        /*
-         * gumballMachine.insertQuarter();
-         * gumballMachine.turnCrank();
-         * 
-         * System.out.println(gumballMachine);
-         * 
-         * gumballMachine.insertQuarter();
-         * gumballMachine.turnCrank();
-         * gumballMachine.insertQuarter();
-         * gumballMachine.turnCrank();
-         * 
-         * gumballMachine.refill(5);
-         * gumballMachine.insertQuarter();
-         * gumballMachine.turnCrank();
-         * 
-         * System.out.println(gumballMachine);
-         */
-        monitor.report();
+            gumballMachine = new GumballMachine(args[0], count);
+            Naming.rebind("//" + args[0] + "/gumballmachine", gumballMachine);
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
     }
 }
