@@ -1,0 +1,26 @@
+package compound.combining.observer;
+
+public class RubberDuck implements Quackable {
+    private Observable observable;
+
+    public RubberDuck() {
+        observable = new Observable(this);
+    }
+
+    public void quack() {
+        System.out.println("キューキュー");
+        notifyObservers();
+    }
+
+    public void registerObserver(Observer observer) {
+        observable.registerObserver(observer);
+    }
+
+    public void notifyObservers() {
+        observable.notifyObservers();
+    }
+
+    public String toString() {
+        return "ゴムのアヒル";
+    }
+}
