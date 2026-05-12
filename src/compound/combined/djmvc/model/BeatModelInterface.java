@@ -1,21 +1,21 @@
 package compound.combined.djmvc.model;
 
 public interface BeatModelInterface {
-    void initialize();
+    public void initialize();
 
-    void on();
+    public void on();
 
-    void off();
+    public void off();
 
-    void setBPM(int bmp);
+    public void setBPM(int bmp);
 
-    int getBPM();
+    public int getBPM();
 
-    void registerObserver(BeatObserver o);
+    public void registerObserver(BeatObserver o);
 
-    void removeObserver(BeatObserver o);
+    public void removeObserver(BeatObserver o);
 
-    void registerObserver(BPMObserver o);
+    public void registerObserver(BPMObserver o);
 
-    void removeObserver(BPMObserver o);
+    public void removeObserver(BPMObserver o);
 }
