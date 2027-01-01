@@ -28,17 +28,17 @@
                         <mxPoint x="640" y="230" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="12" value="Extends" style="endArrow=block;endSize=16;endFill=0;html=1;entryX=0.494;entryY=1.023;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="14">
+                <mxCell id="12" value="Implements" style="dashed=1;endArrow=block;endSize=16;endFill=0;html=1;entryX=0.494;entryY=1.023;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="14">
                     <mxGeometry width="160" relative="1" as="geometry">
                         <mxPoint x="530" y="320" as="sourcePoint"/>
                         <mxPoint x="400" y="271.75" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="13" value="Target" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-                    <mxGeometry x="320" y="160" width="160" height="70" as="geometry"/>
+                <mxCell id="13" value="&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;div&gt;Target&lt;/div&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="320" y="160" width="160" height="84" as="geometry"/>
                 </mxCell>
                 <mxCell id="14" value="&lt;div&gt;+ request()&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="13">
-                    <mxGeometry y="26" width="160" height="44" as="geometry"/>
+                    <mxGeometry y="40" width="160" height="44" as="geometry"/>
                 </mxCell>
                 <mxCell id="15" value="" style="endArrow=open;endFill=1;endSize=12;html=1;entryX=0;entryY=0.143;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="13">
                     <mxGeometry width="160" relative="1" as="geometry">
